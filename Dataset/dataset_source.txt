@@ -1,0 +1,9 @@
+Dataset Name: Brazilian E-Commerce Public Dataset by Olist
+
+Source: Kaggle
+
+Link: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+The dataset contains information about customers, orders, products, payments, and order items.
+
+The dataset was used for SQL analysis and Power BI dashboard development.
